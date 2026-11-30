@@ -16,6 +16,16 @@
   "enableCash": true,
   "productsCatalog": [
     {
+      "name": "حشو اسنان",
+      "sku": "SKU-99669",
+      "category": "طب وتجميل أسنان",
+      "price": "500 ج.م",
+      "numericPrice": 500,
+      "description": "متاح للطلب الفوري عبر المتجر الإلكتروني",
+      "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1200&auto=format&fit=crop&q=80",
+      "imageUrl": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1200&auto=format&fit=crop&q=80"
+    },
+    {
       "id": "alkhalig_dental_item1",
       "name": "الخدمة الرئيسية لـ عيادة الخليج لطب الأسنان",
       "price": "حسب المعاينة والاستشارة",
@@ -28,6 +38,7 @@
   ],
   "appCustomization": {
     "mainCategories": [
+      "طب وتجميل أسنان",
       "general"
     ]
   },
