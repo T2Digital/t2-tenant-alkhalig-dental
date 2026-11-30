@@ -1,0 +1,28 @@
+{
+  "name": "كلين ماستر - رائد خدمات التنظيف في مصر",
+  "short_name": "Clean Master",
+  "description": "خدمات تنظيف احترافية للمنازل، الشركات والمكاتب، وسجاد المساجد بأحدث تقنيات البخار والتعقيم تحت إدارة T2 ديجيتال سولوشنز.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FCFCF9",
+  "theme_color": "#21808D",
+  "orientation": "portrait-primary",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/f52dPHc/1000049048.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.ibb.co/f52dPHc/1000049048.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "utilities", "business"]
+}

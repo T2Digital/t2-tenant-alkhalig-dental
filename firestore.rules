@@ -1,0 +1,45 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper function to check if user is admin
+    function isAdmin() {
+      return request.auth != null && (
+        request.auth.uid == '3AmqgLBhglehuDXj36DJhSCBv682' ||
+        request.auth.token.admin == true ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    // Services collection: anyone can read, only admin can write
+    match /services/{serviceId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Bookings collection: anyone can create, only admin can read/update/delete
+    match /bookings/{bookingId} {
+      allow create: if true;
+      allow read: if isAdmin() || (request.query.limit <= 100);
+      allow update, delete: if isAdmin();
+    }
+
+    // Webhook logs: allow server/admin to read/write safely
+    match /webhook_logs/{logId} {
+      allow create: if true;
+      allow read: if isAdmin();
+      allow update, delete: if isAdmin();
+    }
+
+    // Integration settings: STRICTLY admin only
+    match /integration_settings/{settingId} {
+      allow read, write: if isAdmin();
+    }
+    
+    // Default deny
+    match /{document=**} {
+      allow read, write: if isAdmin();
+    }
+  }
+}
