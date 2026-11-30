@@ -1,15 +1,37 @@
 {
-  "slug": "clean-master",
-  "id": "clean_master",
-  "name": "كلين ماستر",
-  "slogan": "رائد خدمات التنظيف بالبخار والتعقيم الشامل",
-  "businessType": "خدمات التنظيف والتعقيم والصيانة",
-  "logoUrl": "https://i.ibb.co/f52dPHc/1000049048.jpg",
-  "primaryColor": "#21808D",
-  "accentColor": "#13343B",
-  "phone": "01013373634",
-  "whatsapp": "201013373634",
+  "id": "alkhalig_dental",
+  "brandId": "alkhalig_dental",
+  "slug": "alkhalig-dental",
+  "name": "عيادة الخليج لطب الأسنان",
+  "slogan": "طب وتجميل أسنان",
+  "logoUrl": "",
+  "phone": "01040441411",
+  "whatsapp": "01040441411",
+  "adminEmail": "owner@alkhalig-dental.t2.app",
+  "adminPin": "441411",
+  "primaryColor": "#bba775",
+  "accentColor": "#0f172a",
+  "commercialRegister": "",
+  "taxCardNumber": "",
   "enableCash": true,
-  "advancePaymentPct": 25,
-  "discountPct": 10
+  "productsCatalog": [
+    {
+      "id": "alkhalig_dental_item1",
+      "name": "الخدمة الرئيسية لـ عيادة الخليج لطب الأسنان",
+      "price": "حسب المعاينة والاستشارة",
+      "category": "general",
+      "imageUrl": "https://i.ibb.co/wZb3B97S/67b5f03a9918.jpg",
+      "images": [
+        "https://i.ibb.co/wZb3B97S/67b5f03a9918.jpg"
+      ]
+    }
+  ],
+  "appCustomization": {
+    "mainCategories": [
+      "general"
+    ]
+  },
+  "templateId": "clean_master",
+  "appTemplate": "services_booking",
+  "ezZelApiBase": "https://t2os.app"
 }
